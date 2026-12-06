@@ -28,7 +28,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          ZIP_FILE="DichManHinh_Source.zip"
+          ZIP_FILE="DichManHinh_Source_FIXED-1.zip"
           test -f "$ZIP_FILE"
           mkdir -p extracted
           unzip -q "$ZIP_FILE" -d extracted
